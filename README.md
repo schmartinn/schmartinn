@@ -3,14 +3,12 @@
 **I'm Martin – a 19-year-old student from Austria 🇦🇹**  
 Currently studying software engineering at a higher technical institute (HTL).  
 
-- 💻 I like building stuff
+- 💻 I like building applications & websites
 - ⚙️ I enjoy working on the frontend although I prefer backend
-- 🔐 Currently very interested in the basics and fundamentals of cyber security
+- 🔐 Currently very interested in cyber security
 - 🧠 I like learning new things on my own
 - 🔌 Also interested in basic electronics and embedded systems  
-- 🎨 Into 3D design, video editing and other stuff
-
-Always curious. Always learning.
+- 🎨 Into 3D design, video editing and gaming
 
 ---
 
@@ -18,7 +16,7 @@ Always curious. Always learning.
 
 #### Languages
 
-![Languages](https://skillicons.dev/icons?i=html,css,js,ts,py,java,mysql,bash)
+![Languages](https://skillicons.dev/icons?i=html,css,js,ts,rust,java,python,mysql,bash)
 
 #### Frameworks & Libraries
 
@@ -32,29 +30,25 @@ Always curious. Always learning.
 
 ![OS](https://skillicons.dev/icons?i=windows,linux,arch,debian,kali)
 
-#### Databases
-
-![DBs](https://skillicons.dev/icons?i=mysql,postgres,supabase)
-
 ---
 
-### ⚡ Stuff I’ve Also Played With
+### ⚡ Cool Things I’ve Also Played With
 
 - **Arduino** – for school stuff  
 - **LaTeX** – for documentation  
-- **Blender** – 3D stuff for fun  
+- **Blender** – 3D animations
 - **Bun** – fast JS runtime  
 - **PyQt** – tiny GUI apps  
-- **Regex** – sometimes useful, mostly pain  
-- **Adobe Tools** – video/image editing when needed
+- **Adobe Tools** – video/image editing
 
 ---
 
 ### 📖 Currently Reading
 
-<!-- ![Status: Reading](https://img.shields.io/badge/status-reading-blue) -->
 * *Design Patterns: Elements of Reusable Object-Oriented Software* by **The Gang of Four**
 
 ---
 
 > *"It’s not a bug, it’s a feature!"*
+
+<!-- Author: schmartinn -->
