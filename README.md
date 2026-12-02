@@ -1,6 +1,6 @@
 # Hey there 👋
 
-**I'm Martin – a 19-year-old student from Austria 🇦🇹**  
+**I'm Martin – a 20-year-old student from Austria 🇦🇹**  
 Currently studying software engineering at a higher technical institute (HTL).  
 
 - 💻 I like building applications & websites
